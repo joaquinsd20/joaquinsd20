@@ -1,13 +1,12 @@
-<h1 align="center">Hola, soy Joaquín 👋</h1>
+<h1 align="center">Hola, soy Joaquín </h1>
 <h3 align="center">Desarrollador Full Stack · Java / Spring Boot + Angular · Trujillo, Perú 🇵🇪</h3>
 
 ---
 
 ### 🧑‍💻 Sobre mí
 
-Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y practicante de desarrollo de software. Me gusta diseñar la arquitectura de un sistema y construirlo de punta a punta: base de datos, API, interfaz y despliegue.
+Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y desarrollador de software (web, móvil, escritorio). Me gusta diseñar la arquitectura de un sistema y construirlo de punta a punta: base de datos, API, interfaz y despliegue.
 
-- 🔭 Actualmente desarrollo una plataforma web de gestión de expedientes legales con **Java y Spring Boot**
 - 💼 Freelance full stack desde 2024
 - 🎯 Busco **prácticas o puesto junior full stack** (Spring Boot + Angular)
 - 📫 Escríbeme a **danieljoaquin932@gmail.com**
@@ -32,6 +31,7 @@ Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y practicante de
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
+| [**LEXIA**](https://lexia-beige.vercel.app/) ⭐ | Plataforma web para un estudio jurídico: gestión de expedientes y documentos, alertas automáticas y control de tareas. En producción | Java · Spring Boot · API REST · MySQL · Supabase · Render · Vercel |
 | [**Omnicanal**](https://github.com/joaquinsd20/Omnicanal) | Plataforma SaaS de inventarios, ventas multicanal, kardex automático, costos de importación y panel financiero | Angular · Spring Boot · MySQL · JWT · Docker |
 | [**Deron Cuts**](https://github.com/joaquinsd20/deron-cuts) | Web para barbería con reservas online y panel admin de citas, servicios y pagos | Spring Boot · MySQL · JWT · WebSocket |
 | [**TaxiSign**](https://github.com/joaquinsd20/TAXI-SIGN) | App de transporte para personas con discapacidad auditiva y del habla | Kotlin · Android |
