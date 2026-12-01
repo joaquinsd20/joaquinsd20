@@ -1,10 +1,6 @@
 <h1 align="center">Hola, soy Joaquín 👋</h1>
 <h3 align="center">Desarrollador Full Stack · Java / Spring Boot + Angular · Trujillo, Perú 🇵🇪</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Diseño+la+arquitectura+y+la+construyo;Backend+%2B+Frontend+%2B+Mobile;Abierto+a+prácticas+full+stack" alt="Typing SVG" />
-</p>
-
 ---
 
 ### 🧑‍💻 Sobre mí
@@ -15,6 +11,12 @@ Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y practicante de
 - 💼 Freelance full stack desde 2024
 - 🎯 Busco **prácticas o puesto junior full stack** (Spring Boot + Angular)
 - 📫 Escríbeme a **danieljoaquin932@gmail.com**
+
+<p align="left">
+  <a href="https://joaquin-sanchez.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/joaquin-sanchez-9a8663385/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:danieljoaquin932@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
@@ -35,12 +37,3 @@ Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y practicante de
 | [**TaxiSign**](https://github.com/joaquinsd20/TAXI-SIGN) | App de transporte para personas con discapacidad auditiva y del habla | Kotlin · Android |
 | [**Corporación Rubio**](https://github.com/joaquinsd20/CorporacionRubio.LogisticaYVentas) | Sistema logístico B2B con arquitectura N-Capas | .NET 8 · C# · SQL Server |
 | [**El Porvenir Decide**](https://github.com/joaquinsd20/ENCUESTAS-SISTEMA) | Sistema para registrar y contabilizar encuestas de campo | JavaScript |
-
----
-
-### 📊 Estadísticas
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=joaquinsd20&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquinsd20&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
-</p>
