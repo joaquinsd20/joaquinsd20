@@ -3,13 +3,13 @@
 
 ---
 
-### 🧑‍💻 Sobre mí
+###  Sobre mí
 
 Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y desarrollador de software (web, móvil, escritorio). Me gusta diseñar la arquitectura de un sistema y construirlo de punta a punta: base de datos, API, interfaz y despliegue.
 
-- 💼 Freelance full stack desde 2024
-- 🎯 Busco **prácticas o puesto junior full stack** (Spring Boot + Angular)
-- 📫 Escríbeme a **danieljoaquin932@gmail.com**
+-  Freelance full stack desde 2024
+-  Busco **prácticas o puesto junior full stack** (Spring Boot + Angular)
+-  Escríbeme a **danieljoaquin932@gmail.com**
 
 <p align="left">
   <a href="https://joaquin-sanchez.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -19,7 +19,7 @@ Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y desarrollador 
 
 ---
 
-### 🛠️ Tecnologías
+###  Tecnologías
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,angular,react,ts,js,html,css,kotlin,androidstudio,cs,dotnet,mysql,firebase,docker,git,github,vercel&perline=9" />
@@ -27,7 +27,7 @@ Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y desarrollador 
 
 ---
 
-### 🚀 Proyectos destacados
+###  Proyectos destacados
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
