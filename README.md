@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy Joaquín </h1>
-<h3 align="center">Desarrollador Full Stack · Java / Spring Boot + Angular · React . Trujillo, Perú 🇵🇪</h3>
+<h3 align="center">Desarrollador Full Stack · Java / Spring Boot + Angular · React - Trujillo, Perú 🇵🇪</h3>
 
 ---
 
@@ -22,7 +22,7 @@ Estudiante de **Ingeniería de Sistemas Computacionales** (UPN) y desarrollador 
 ### 🛠️ Tecnologías
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,html,css,kotlin,androidstudio,cs,dotnet,mysql,firebase,docker,git,github,vercel&perline=9" />
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,react,ts,js,html,css,kotlin,androidstudio,cs,dotnet,mysql,firebase,docker,git,github,vercel&perline=9" />
 </p>
 
 ---
