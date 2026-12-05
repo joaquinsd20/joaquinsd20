@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy Joaquín </h1>
-<h3 align="center">Desarrollador Full Stack · Java / Spring Boot + Angular · Trujillo, Perú 🇵🇪</h3>
+<h3 align="center">Desarrollador Full Stack · Java / Spring Boot + Angular · React . Trujillo, Perú 🇵🇪</h3>
 
 ---
 
